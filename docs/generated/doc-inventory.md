@@ -17,7 +17,6 @@
 - `docs/design-docs/`
   - [STRATEGY.md](../design-docs/STRATEGY.md) — STRATEGY.md — MinerviLism プロジェクト 戦略仕様書
   - [core-beliefs.md](../design-docs/core-beliefs.md) — Core Beliefs (コア設計原則) — 1. 再現性優先
-  - [localhost-visualization-improvements.md](../design-docs/localhost-visualization-improvements.md) — 目的 — localhost 可視化の初回イテレーションで追加したダッシュボード/詳細チャートを次の反復で改善するため、観点別の候補を整理する。
   - [strategy-george-soros.md](../design-docs/strategy-george-soros.md) — strategy-george-soros — Placeholder for future strategy details.
   - [strategy-mark-minervini.md](../design-docs/strategy-mark-minervini.md) — strategy-mark-minervini — Placeholder for future strategy details.
   - [strategy-peter-lynch.md](../design-docs/strategy-peter-lynch.md) — strategy-peter-lynch — Placeholder for future strategy details.
@@ -28,13 +27,6 @@
   - [tech-debt-tracker.md](../exec-plans/tech-debt-tracker.md) — tech-debt-tracker — 目的: 技術的負債の一覧と優先度管理
   - `docs/exec-plans/active/`
     - [index.md](../exec-plans/active/index.md) — exec-plans/active — ここには現在進行中の実行計画を置きます。
-    - [dashboard-followup-batch-2.md](../exec-plans/active/dashboard-followup-batch-2.md) — 実装計画: ダッシュボード軽量化と保守性改善バッチ 2 — - フェーズ: localhost 可視化改善 Phase 3
-    - [dashboard-followup-batch-3.md](../exec-plans/active/dashboard-followup-batch-3.md) — 実装計画: ダッシュボード改善バッチ 3 — - フェーズ: バックテストダッシュボード改善 Phase 5
-    - [dashboard-followup-batch-4.md](../exec-plans/active/dashboard-followup-batch-4.md) — 実装計画: ダッシュボード改善バッチ 4 — - フェーズ: バックテストダッシュボード改善 Phase 6
-    - [dashboard-improvement-batch-1.md](../exec-plans/active/dashboard-improvement-batch-1.md) — 実装計画: ダッシュボード改善バッチ 1 — - タイトル: ダッシュボード改善バッチ 1
-    - [localhost-backend-unavailable-ui-batch.md](../exec-plans/active/localhost-backend-unavailable-ui-batch.md) — 実装計画: localhost backend unavailable UI 改善バッチ — - フェーズ: localhost 可視化改善 Phase 5
-    - [qlib-phase1-release-and-frontend-visualization.md](../exec-plans/active/qlib-phase1-release-and-frontend-visualization.md) — 実装計画: qlib phase-1 リリース整理と localhost 可視化初回イテレーション — - タイトル: qlib phase-1 リリース整理と localhost 可視化初回イテレーション
-    - [repository-rename-to-minervilism.md](../exec-plans/active/repository-rename-to-minervilism.md) — 実装計画: リポジトリ名を MinerviLism へ統一 — - フェーズ: リポジトリ識別子更新
   - `docs/exec-plans/completed/`
     - [index.md](../exec-plans/completed/index.md) — exec-plans/completed — 完了した実行計画の記録を置きます。
     - [backtest-dashboard-renewal.md](../exec-plans/completed/backtest-dashboard-renewal.md) — 実装計画: バックテスト・ダッシュボード改善 — - タイトル: バックテスト・ダッシュボード改善
@@ -43,12 +35,19 @@
     - [backtest-retention.md](../exec-plans/completed/backtest-retention.md) — 変更・削除・作成するファイル — - backend/services/result_store.py
     - [ci-automation.md](../exec-plans/completed/ci-automation.md) — ci-automation — - タイトル: Docker / 契約生成の CI 自動検証
     - [create-root-readme.md](../exec-plans/completed/create-root-readme.md) — create-root-readme — - タイトル: ルート README.md の新規作成と改善提案整理
+    - [dashboard-followup-batch-2.md](../exec-plans/completed/dashboard-followup-batch-2.md) — 実装計画: ダッシュボード軽量化と保守性改善バッチ 2 — - フェーズ: localhost 可視化改善 Phase 3
+    - [dashboard-followup-batch-3.md](../exec-plans/completed/dashboard-followup-batch-3.md) — 実装計画: ダッシュボード改善バッチ 3 — - フェーズ: バックテストダッシュボード改善 Phase 5
+    - [dashboard-followup-batch-4.md](../exec-plans/completed/dashboard-followup-batch-4.md) — 実装計画: ダッシュボード改善バッチ 4 — - フェーズ: バックテストダッシュボード改善 Phase 6
+    - [dashboard-improvement-batch-1.md](../exec-plans/completed/dashboard-improvement-batch-1.md) — 実装計画: ダッシュボード改善バッチ 1 — - タイトル: ダッシュボード改善バッチ 1
     - [doc-freshness-governance.md](../exec-plans/completed/doc-freshness-governance.md) — 実装計画: ドキュメント整合性監査と鮮度維持の自動化 — - タイトル: ドキュメント整合性監査と鮮度維持の自動化
     - [foundation-improvements.md](../exec-plans/completed/foundation-improvements.md) — foundation-improvements — - タイトル: 基盤改善一式の実装
     - [improvement-round-1.md](../exec-plans/completed/improvement-round-1.md) — 変更・削除・作成するファイル — - frontend/src/pages/BacktestDashboard.test.tsx ほか frontend テスト群
     - [improvement-round-2.md](../exec-plans/completed/improvement-round-2.md) — 変更・削除・作成するファイル — - frontend/src/pages/BacktestDashboard.tsx と関連テスト
+    - [localhost-backend-unavailable-ui-batch.md](../exec-plans/completed/localhost-backend-unavailable-ui-batch.md) — 実装計画: localhost backend unavailable UI 改善バッチ — - フェーズ: localhost 可視化改善 Phase 5
     - [mobile-ui-famous-traders-plan.md](../exec-plans/completed/mobile-ui-famous-traders-plan.md) — 実装計画: モバイルUI改善と著名トレーダー戦略拡張 — - フェーズ: localhost 可視化改善 Phase 2
     - [qlib-inspired-architecture.md](../exec-plans/completed/qlib-inspired-architecture.md) — 実装計画: Qlib inspired architecture adaptation — - タイトル: Qlib inspired architecture adaptation
+    - [qlib-phase1-release-and-frontend-visualization.md](../exec-plans/completed/qlib-phase1-release-and-frontend-visualization.md) — 実装計画: qlib phase-1 リリース整理と localhost 可視化初回イテレーション — - タイトル: qlib phase-1 リリース整理と localhost 可視化初回イテレーション
+    - [repository-rename-to-minervilism.md](../exec-plans/completed/repository-rename-to-minervilism.md) — 実装計画: リポジトリ名を MinerviLism へ統一 — - フェーズ: リポジトリ識別子更新
     - [working-memory-governance.md](../exec-plans/completed/working-memory-governance.md) — 実装計画: 長期記憶・文脈維持ルールの文書整理 — - タイトル: 長期記憶・文脈維持ルールの文書整理
 - `docs/product-specs/`
   - [index.md](../product-specs/index.md) — product-specs — 目的
@@ -62,6 +61,7 @@
     - [2026-03-10T02-02-49Z-session-summary.md](../working-memory/session-logs/2026-03-10T02-02-49Z-session-summary.md) — セッションログ: Qlib inspired architecture adaptation — 保存日時: 2026-03-10T02:02:49Z
     - [2026-03-11T08-07-14Z-session-summary.md](../working-memory/session-logs/2026-03-11T08-07-14Z-session-summary.md) — セッションログ: mobile UX and trader strategy expansion — 保存日時: 2026-03-11T08:07:14Z
     - [2026-03-11T18-15-00Z-session-summary.md](../working-memory/session-logs/2026-03-11T18-15-00Z-session-summary.md) — セッションログ: mobile UX completion and validation — 保存日時: 2026-03-11T18:15:00Z
+    - [session-20260312-1007.md](../working-memory/session-logs/session-20260312-1007.md) — セッションワーキングメモリ（保存） — 日時: 2026-03-12T10:07:32Z
   - `docs/working-memory/summaries-lv1/`
     - [index.md](../working-memory/summaries-lv1/index.md) — summaries-lv1 — 目的
   - `docs/working-memory/summaries-lv2/`
